@@ -17,6 +17,7 @@
 - [Finding things](Finding-Things)
 - [Rays and the ground](Rays-and-Ground)
 - [Menus and votes](Menus-and-Votes)
+- [Water and lights](Water-and-Lights)
 - [Helpers](Helpers)
 
 **Finish**
