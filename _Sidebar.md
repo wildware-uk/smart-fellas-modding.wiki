@@ -13,6 +13,9 @@
 - [Creatures](Creatures)
 - [Sounds](Sounds)
 - [Messages and HUD](Messages-and-HUD)
+- [HUD widgets and markers](HUD-Widgets-and-Markers)
+- [Finding things](Finding-Things)
+- [Helpers](Helpers)
 
 **Finish**
 - [Testing and publishing](Testing-and-Publishing)
@@ -27,4 +30,5 @@
 - [Piece](Reference-Piece)
 - [Creature](Reference-Creature)
 - [Timers](Reference-Timers)
+- [Helpers](Reference-Helpers)
 - [Types](Reference-Types)

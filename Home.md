@@ -19,12 +19,17 @@ scores, the clock and who wins. Any mode plays on any map.
 
 Each page has a whole script you can copy and run.
 
-- [Players](Players): find players, move them, score them, give them roles.
+- [Players](Players): find players, move them, score them, give them roles, change their speed.
 - [Events](Events): hear the match start, players join, eat, get caught.
 - [Timers](Timers): do something later, or every few seconds.
 - [Creatures](Creatures): find, spawn and remove creatures and food.
 - [Sounds](Sounds): play the game's sounds, for everyone or at a spot.
 - [Messages and HUD](Messages-and-HUD): say things, banners, the scoreboard, a player's own line.
+- [HUD widgets and markers](HUD-Widgets-and-Markers): big announcements, bars, counters,
+  countdowns and markers in the world.
+- [Finding things](Finding-Things): the players and creatures near a point.
+- [Helpers](Helpers): maths on points, seeded random numbers, smooth movement, phases, a store
+  for the round, and a log.
 
 ## When you're done
 
