@@ -16,6 +16,7 @@
 - [HUD widgets and markers](HUD-Widgets-and-Markers)
 - [Finding things](Finding-Things)
 - [Rays and the ground](Rays-and-Ground)
+- [Menus and votes](Menus-and-Votes)
 - [Helpers](Helpers)
 
 **Finish**
